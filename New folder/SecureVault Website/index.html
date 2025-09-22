@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureVault - Your Digital Fortress</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>SecureVault</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#security" class="nav-link">Security</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="app/" class="nav-link cta-link primary-cta">
+                    <i class="fas fa-rocket"></i> Get Started
+                </a>
+                <a href="#demo" class="nav-link cta-link secondary-cta">
+                    <i class="fas fa-play"></i> Watch Demo
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Your Digital
+                    <span class="gradient-text">Fortress</span>
+                    Awaits
+                </h1>
+                <p class="hero-subtitle">
+                    Store, manage, and protect your credentials with military-grade encryption. 
+                    Experience the future of digital security with SecureVault.
+                </p>
+                <div class="hero-actions">
+                    <a href="app/" class="btn btn-primary btn-large">
+                        <i class="fas fa-rocket"></i>
+                        Start Free Trial
+                    </a>
+                    <a href="#demo" class="btn btn-secondary btn-large">
+                        <i class="fas fa-play"></i>
+                        Watch Demo
+                    </a>
+                    <a href="#features" class="btn btn-outline btn-large">
+                        <i class="fas fa-info-circle"></i>
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-quick-actions">
+                    <button class="quick-btn" onclick="scrollToSection('features')">
+                        <i class="fas fa-shield-virus"></i>
+                        <span>Security Features</span>
+                    </button>
+                    <button class="quick-btn" onclick="scrollToSection('pricing')">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>View Pricing</span>
+                    </button>
+                    <button class="quick-btn" onclick="window.open('app/', '_blank')">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span>Try Now</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">1M+</span>
+                        <span class="stat-label">Users Protected</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">256-bit</span>
+                        <span class="stat-label">Encryption</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="security-animation">
+                    <div class="vault-door">
+                        <div class="door-panel">
+                            <div class="lock-indicator"></div>
+                            <div class="security-grid"></div>
+                        </div>
+                    </div>
+                    <div class="floating-icons">
+                        <i class="fas fa-lock"></i>
+                        <i class="fas fa-shield-alt"></i>
+                        <i class="fas fa-key"></i>
+                        <i class="fas fa-fingerprint"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose SecureVault?</h2>
+                <p class="section-subtitle">
+                    Advanced security meets intuitive design. Protect what matters most.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3>Military-Grade Encryption</h3>
+                    <p>AES-256 encryption ensures your data is protected with the same standards used by banks and governments.</p>
+                    <div class="feature-actions">
+                        <button class="feature-btn" onclick="showFeatureDetails('encryption')">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </button>
+                        <button class="feature-btn secondary" onclick="window.open('app/', '_blank')">
+                            <i class="fas fa-shield-alt"></i> Try It
+                        </button>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Cross-Platform Access</h3>
+                    <p>Access your vault from any device, anywhere. Seamless synchronization across all your platforms.</p>
+                    <div class="feature-actions">
+                        <button class="feature-btn" onclick="showFeatureDetails('cross-platform')">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </button>
+                        <button class="feature-btn secondary" onclick="window.open('app/', '_blank')">
+                            <i class="fas fa-mobile-alt"></i> Try It
+                        </button>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Smart Password Generator</h3>
+                    <p>AI-powered password generation creates unbreakable passwords tailored to each platform's requirements.</p>
+                    <div class="feature-actions">
+                        <button class="feature-btn" onclick="showFeatureDetails('password-generator')">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </button>
+                        <button class="feature-btn secondary" onclick="window.open('app/', '_blank')">
+                            <i class="fas fa-dice"></i> Generate
+                        </button>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye-slash"></i>
+                    </div>
+                    <h3>Zero-Knowledge Architecture</h3>
+                    <p>We can't see your data. Only you have the keys to your digital kingdom.</p>
+                    <div class="feature-actions">
+                        <button class="feature-btn" onclick="showFeatureDetails('zero-knowledge')">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </button>
+                        <button class="feature-btn secondary" onclick="window.open('app/', '_blank')">
+                            <i class="fas fa-lock"></i> Secure
+                        </button>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Real-Time Sync</h3>
+                    <p>Changes sync instantly across all devices. Never lose access to your credentials again.</p>
+                    <div class="feature-actions">
+                        <button class="feature-btn" onclick="showFeatureDetails('sync')">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </button>
+                        <button class="feature-btn secondary" onclick="window.open('app/', '_blank')">
+                            <i class="fas fa-sync-alt"></i> Sync
+                        </button>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Security Analytics</h3>
+                    <p>Monitor your security posture with detailed insights and breach notifications.</p>
+                    <div class="feature-actions">
+                        <button class="feature-btn" onclick="showFeatureDetails('analytics')">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </button>
+                        <button class="feature-btn secondary" onclick="window.open('app/', '_blank')">
+                            <i class="fas fa-chart-line"></i> Analyze
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Section -->
+    <section id="security" class="security">
+        <div class="container">
+            <div class="security-content">
+                <div class="security-text">
+                    <h2>Built for Security, Designed for Trust</h2>
+                    <p>
+                        SecureVault employs cutting-edge cryptographic techniques to ensure your data 
+                        remains private and secure. Our zero-knowledge architecture means even we 
+                        can't access your information.
+                    </p>
+                    <div class="security-features">
+                        <div class="security-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>End-to-End Encryption</span>
+                        </div>
+                        <div class="security-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Multi-Factor Authentication</span>
+                        </div>
+                        <div class="security-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Biometric Protection</span>
+                        </div>
+                        <div class="security-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Regular Security Audits</span>
+                        </div>
+                    </div>
+                    <a href="app/" class="btn btn-primary">Experience Security</a>
+                </div>
+                <div class="security-visual">
+                    <div class="encryption-animation">
+                        <div class="data-flow">
+                            <div class="data-point"></div>
+                            <div class="data-point"></div>
+                            <div class="data-point"></div>
+                        </div>
+                        <div class="encryption-layer">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">
+                    Choose the plan that fits your security needs
+                </p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">0</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Up to 50 credentials</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Basic encryption</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Password generator</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Mobile app access</span>
+                        </div>
+                    </div>
+                    <a href="app/" class="btn btn-outline">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">9</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Unlimited credentials</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Advanced encryption</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Multi-factor auth</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Security analytics</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Priority support</span>
+                        </div>
+                    </div>
+                    <a href="app/" class="btn btn-primary">Start Pro Trial</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">25</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Everything in Pro</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Team management</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>SSO integration</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Custom deployment</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>24/7 support</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-outline">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Secure Your Digital Life?</h2>
+                <p>Join millions of users who trust SecureVault with their most sensitive information.</p>
+                <a href="app/" class="btn btn-primary btn-large">
+                    <i class="fas fa-shield-alt"></i>
+                    Start Your Free Trial
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>SecureVault</span>
+                    </div>
+                    <p>Your digital fortress for secure credential management.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#security">Security</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="app/">App</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SecureVault. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="floating-action-btn" id="floatingActionBtn">
+        <button class="fab-main" onclick="toggleFAB()">
+            <i class="fas fa-plus"></i>
+        </button>
+        <div class="fab-menu" id="fabMenu">
+            <button class="fab-item" onclick="window.open('app/', '_blank')" title="Open App">
+                <i class="fas fa-shield-alt"></i>
+            </button>
+            <button class="fab-item" onclick="scrollToSection('features')" title="Features">
+                <i class="fas fa-star"></i>
+            </button>
+            <button class="fab-item" onclick="scrollToSection('pricing')" title="Pricing">
+                <i class="fas fa-dollar-sign"></i>
+            </button>
+            <button class="fab-item" onclick="scrollToTop()" title="Back to Top">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
